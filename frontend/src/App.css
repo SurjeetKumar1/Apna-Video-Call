@@ -1,0 +1,90 @@
+.landingPageContainer{
+    width: 100vw;
+    height: 100vh;
+    background: url("../public//images/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.landingPageContainer nav{
+    padding-inline: 1.2rem;
+    padding-block: 1.6rem;
+    display:  flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.landingPageContainer nav h2{
+    font-size: 1.8rem;
+    font-weight: 500;
+
+}
+.landingPageContainer nav .navList{
+    display: flex;
+    gap: 1.3rem;
+    cursor: pointer;
+}
+.landingMainContainer{
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 3rem;
+    height: 80vh;
+    align-items: center;
+}
+.landingMainContainer >div:nth-child(1){
+ font-size: 2.2rem;
+}
+.landingMainContainer >div:nth-child(1) div[role="button"]{
+  background: #D97500;
+  width: fit-content;
+  padding: 1rem 4rem;
+  border-radius: 20px;
+  margin-top: 1.47rem;
+  cursor: pointer;
+}
+.landingMainContainer >div:nth-child(1) div[role="button"]:hover{
+    background: #9a5404;
+}
+
+.landingMainContainer >div:nth-child(1) a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.7rem;
+}
+.landingMainContainer >div:nth-child(2) img{
+height: 70vh;
+width: auto;
+}
+
+
+/* authentication css */
+.auth-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+  }
+  .auth-grid-container img{
+width: 50vw;
+height: auto;
+  }
+  
+  .auth-grid-container .grid-item1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Responsive for small screens */
+  @media screen and (max-width: 768px) {
+    .auth-grid-container {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto auto;
+    }
+  
+    .auth-grid-container .grid-item1 img {
+        margin-top: 3rem;
+      width: 90vw; /* Reduce image size on small screens */
+      height: auto;
+    }
+  }
+  
